@@ -12,6 +12,6 @@
   },
   "devDependencies": {
     "typescript": "^3.6",
-    "tsc-watch": "^4.0"
+    "tsc-watch": "^4.6"
   }
 }
